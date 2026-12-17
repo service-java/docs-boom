@@ -1,0 +1,1 @@
+const e={securityLevel:"loose",startOnLoad:!1,theme:"neutral",fontFamily:"inherit",htmlLabels:!1,flowchart:{curve:"basis",padding:14,nodeSpacing:36,rankSpacing:48,useMaxWidth:!0,wrappingWidth:300},sequence:{useMaxWidth:!0}};export{e as default};
